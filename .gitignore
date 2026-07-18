@@ -1,0 +1,10 @@
+# Kiro / Claude agent workspace
+.kiro/
+.claude/
+
+# Environment / secrets
+.env
+.env.*
+
+# OS / editor cruft
+.DS_Store
