@@ -1,0 +1,18 @@
+{
+  "mcpServers": {
+    "TalkToFigma": {
+      "command": "bunx",
+      "args": ["cursor-talk-to-figma-mcp@latest"],
+      "autoApprove": [
+        "join_channel",
+        "create_frame",
+        "create_text",
+        "set_focus",
+        "get_node_info",
+        "get_selection",
+        "get_document_info"
+      ],
+      "disabled": false
+    }
+  }
+}
